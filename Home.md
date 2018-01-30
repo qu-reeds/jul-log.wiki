@@ -18,4 +18,3 @@
 - [`vid`](https://github.com/qu-reeds/vid-log/wiki/) (Videos)
 - [`edu`](https://github.com/qu-reeds/edu-log/wiki/) (Educational material)
 - [`pol`](https://github.com/qu-reeds/pol-log/wiki/) (Geopolitical data)
-- [`jl`](https://github.com/qu-reeds/jl-log/wiki/) (Julia-related)
