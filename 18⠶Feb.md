@@ -5,3 +5,7 @@
 ## 7
 
 - [x] http://opensourc.es/blog/hungarian-method
+
+## 8
+
+- [ ] http://www.sysml.cc/doc/37.pdf
